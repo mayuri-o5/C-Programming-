@@ -16,8 +16,10 @@ int main()
     else{
         printf("Scissor\n");
     }
+
     srand(time(0));
     int computer = (rand() % 3 + 1);
+
     printf("Computer = ");
     if(computer == 1){
         printf("Rock\n");
@@ -28,7 +30,7 @@ int main()
         printf("Scissor\n");
     }
     if(user == computer){
-        printf("Draw\n");
+        printf("Draw!\n");
     }
     else if((user == 1 && computer == 3) || (user == 2 && computer == 1) || (user == 3 && computer == 2)){
         printf("You win!\n");
